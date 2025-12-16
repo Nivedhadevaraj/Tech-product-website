@@ -1,0 +1,278 @@
+.navbar {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    padding-left: 50px;
+    padding: 20px;
+    background-color: #DC9AF2;
+}
+
+.in {
+    display: flex;
+    flex-direction: row;
+    gap: 450px;
+    border: none;
+    border-radius: 20px;
+    background-color: white;
+    padding: 10px;
+    width: 600px;
+    height: 30px;
+    margin-left: 100px;
+    margin-top: 30px;
+}
+
+.in p {
+    font-size: 30px;
+    margin-top: -5px;
+}
+
+.inn {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.inn button {
+    width: 100px;
+    height: 45px;
+    background-color: #13B82E;
+    border: none;
+    border-radius: 10px;
+}
+
+.navtwo {
+    display: flex;
+    flex-direction: row;
+    gap: 150px;
+    font-size: 30px;
+    background-color: #DC9AF2;
+    padding-left: 50px;
+}
+
+.bar {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+.bar a {
+    text-decoration: none;
+}
+@media(max-width:767px) {
+        .navtwo {
+        gap: 50px;
+        font-size: 15px;
+    }
+
+    .navbar {
+        gap: 30px;
+    }
+
+    .in {
+        gap: 50px
+    }
+
+    .in p {
+        font-size: 15px;
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+    .navtwo {
+        gap: 100px;
+        font-size: 20px;
+    }
+
+    .navbar {
+        gap: 30px;
+    }
+
+    .in {
+        gap: 50px
+    }
+
+    .in p {
+        font-size: 20px;
+    }   
+}
+.heading{
+    text-align:center;
+    font-size: 50px;
+}
+.imagegallery{
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:100px;
+    margin-left:50px;
+}
+.imagegall{
+ display:flex;
+    flex-direction:row;
+    gap:200px;
+    margin-left:50px;  
+    font-size:20px; 
+}
+.text{
+    font-size:40px;
+    margin:50px;
+    margin-top:80px;
+}
+.gal {
+    position: relative;
+    padding: 40px;
+}
+.gal img {
+    width: 400px;
+    height: auto;
+}
+
+/* Arrow text box */
+.intext {
+    position: absolute;
+    left: 450px;
+    top: 150px;
+    width: 800px;
+    padding: 25px 35px;
+    background-color: #ff8c1a;
+    font-size: 20px;
+    line-height: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Arrow shape */
+.intext::before {
+    content: "";
+    position: absolute;
+    left: -40px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 0;
+    height: 0;
+    border-top: 40px solid transparent;
+    border-bottom: 40px solid transparent;
+    border-right: 40px solid #ff8c1a;
+}
+
+/* Text colors */
+.intext h1 {
+    margin: 0 0 15px;
+    color: white;
+}
+
+.intext p {
+    margin: 0;
+    color: black;
+}
+.inntext {
+    position: absolute;
+    left: 450px;
+    top: 150px;
+    width: 800px;
+    padding: 25px 35px;
+    background-color: #ff8c1a;
+    font-size: 20px;
+    line-height: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Arrow shape */
+.inntext::before {
+    content: "";
+    position: absolute;
+    left: -40px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 0;
+    height: 0;
+    border-top: 40px solid transparent;
+    border-bottom: 40px solid transparent;
+    border-right: 40px solid #ff8c1a;
+}
+
+/* Text colors */
+.inntext h1 {
+    margin: 0 0 15px;
+    color: white;
+}
+
+.inntext p {
+    margin: 0;
+    color: black;
+}
+@media(max-width:767px){
+ .imagegallery{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:50px;
+    margin-left:50px;
+}
+.imagegall{
+    display:none;
+} 
+.intext{
+    left:100px;
+    top:550px;
+    width:500px;
+}
+.inntext{
+    left:100px;
+    top:600px;
+    width:500px;
+}
+.gal img{
+    margin-left:120px;
+    margin-top:120px;
+}
+}
+@media(min-width:767px) and (max-width:1024px){
+ .imagegallery{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:50px;
+    margin-left:150px;
+}
+.imagegall{
+    display:none;
+} 
+.intext{
+    left:100px;
+    top:550px;
+    width:700px;
+}
+.inntext{
+    left:100px;
+    top:600px;
+    width:700px;
+}
+.gal img{
+    margin-left:220px;
+    margin-top:120px;
+}
+}
+/*last page*/
+.lastpage{
+    display:flex;
+    flex-direction:row;
+    gap:80px;
+    background-color:#e5fd5d ;
+    padding-left:100px;
+    font-size:20px;
+}
+@media(min-width:767px) and (max-width:1024px){
+    .lastpage{
+        gap:50px;
+        padding-left:50px;
+        font-size:15px;
+        margin-top:200px;
+    }
+}
+@media(max-width:767px){
+    .lastpage{
+        flex-direction:column;
+        gap:30px;
+        text-align:center;
+        margin-top:200px;
+    }
+}

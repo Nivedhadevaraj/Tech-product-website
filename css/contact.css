@@ -1,0 +1,116 @@
+.navbar {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    padding-left: 50px;
+    padding: 20px;
+    background-color: #DC9AF2;
+}
+
+.in {
+    display: flex;
+    flex-direction: row;
+    gap: 450px;
+    border: none;
+    border-radius: 20px;
+    background-color: white;
+    padding: 10px;
+    width: 600px;
+    height: 30px;
+    margin-left: 100px;
+    margin-top: 30px;
+}
+
+.in p {
+    font-size: 30px;
+    margin-top: -5px;
+}
+
+.inn {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.inn button {
+    width: 100px;
+    height: 45px;
+    background-color: #13B82E;
+    border: none;
+    border-radius: 10px;
+}
+
+.navtwo {
+    display: flex;
+    flex-direction: row;
+    gap: 150px;
+    font-size: 30px;
+    background-color: #DC9AF2;
+    padding-left: 50px;
+}
+
+.bar {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+.bar a {
+    text-decoration: none;
+}
+@media(max-width:767px) {
+        .navtwo {
+        gap: 50px;
+        font-size: 15px;
+    }
+
+    .navbar {
+        gap: 30px;
+    }
+
+    .in {
+        gap: 50px
+    }
+
+    .in p {
+        font-size: 15px;
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+    .navtwo {
+        gap: 100px;
+        font-size: 20px;
+    }
+
+    .navbar {
+        gap: 30px;
+    }
+
+    .in {
+        gap: 50px
+    }
+
+    .in p {
+        font-size: 20px;
+    }   
+}
+/*contact form*/
+.form{
+    margin-top:50px;
+    text-align:center;
+    font-size:30px;
+}
+.length{
+    width:500px;
+}
+.form button{
+    background-color: #13B82E;
+    color:black;
+    border:none;
+    border-radius:20px;
+    width:200px;
+    height:50px;
+    font-size:20px;
+    margin-top:30px;
+}
